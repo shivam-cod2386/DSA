@@ -1,39 +1,42 @@
-class MergeSort:
-  def mergeSort(self, arr=None):
-    if arr is None:
-      arr = []
-      print("Enter the length of array: ")
-      n = int(input())
-      print("Enter the elements of the array: ")
-      for i in range(0, n):
-        arr.append(int(input()))
-    if len(arr) <=1:
-      return arr
-    mid = len(arr)//2
-    leftArr = arr[:mid]
-    rightArr = arr[mid:]
+class  MergeSort:
+    
+    def mergeSort(self, arr, low=None, high=None):
+        if low is None:
+            low = 0
+        if high is None:
+            high = len(arr) - 1
+        if low >= high:
+            return
+        mid  = (low + high)//2
+        self.mergeSort(arr, low, mid)
+        self.mergeSort(arr, mid+1, high)
+        self.merge(arr, low, mid, high)
 
-    sortedleftArr = self.mergeSort(leftArr)
-    sortedrightArr = self.mergeSort(rightArr)
+    def merge(self, arr, low, mid, high):
+        temp = []
+        left =  low
+        right = mid +1
+        while(left <= mid and right <= high):
+            if arr[left]<=arr[right]:
+                temp.append(arr[left])
+                left+=1
+            else:
+                temp.append(arr[right])
+                right+=1
 
-    return self.merge(sortedleftArr, sortedrightArr)
+        temp.extend(arr[left:mid + 1])
+        temp.extend(arr[right:high + 1])
 
-  def merge(self, left, right):
-    result = []
-    i = j = 0
-    while i < len(left) and j < len(right):
-      if left[i] < right[j]:
-        result.append(left[i])
-        i+= 1
-      else:
-        result.append(right[j])
-        j+=1
+        for i in range(low, high + 1):
+            arr[i] = temp[i-low]
+        return arr
+arr = []
+print("Enter the length of array: ")
+n = int(input())
+print(f"Enter {n} elements in the  array: ")
+for i in range(0, n):
+    arr.append(int(input()))
+obj = MergeSort()
+obj.mergeSort(arr)
+print(arr)
 
-    result.extend(left[i:])
-    result.extend(right[j:])
-
-    return result
-
-
-ms = MergeSort()
-print(ms.mergeSort())
