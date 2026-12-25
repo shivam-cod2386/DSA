@@ -1,10 +1,10 @@
 class PrintNto1:
-    # def rec(self, n ):
+    def rec(self, n ):
         
-    #     if n < 1:
-    #         return
-    #     print(n,  end = " ")
-    #     self.rec(n-1)
+        if n < 1:
+            return
+        print(n,  end = " ")
+        self.rec(n-1)
 
     # BY BACKTRACKING
     def rec(self, n, i = 1):
