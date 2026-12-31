@@ -21,5 +21,6 @@ public class ReturnXtoPowerN {
         ReturnXtoPowerN obj = new ReturnXtoPowerN();
         int value = obj.XtoPowerN(x,n);
         System.out.println("The answer is: "+ value);
+        sc.close();
     }
 }

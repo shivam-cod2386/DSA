@@ -18,5 +18,6 @@ public class FibonacciSeries {
         FibonacciSeries obj = new FibonacciSeries();
         int fib = obj.fibonacci(n);
         System.out.println("The fibonacci of the given number will be: "+fib);
+        sc.close();
     }
 }

@@ -92,6 +92,7 @@ class LeftRotateArrayByK{
         int k = sc.nextInt();
         LeftRotateArrayByK obj = new LeftRotateArrayByK();
         obj.RotateByK(arr, n, k);
+        sc.close();
 
     }
 }

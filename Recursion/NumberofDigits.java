@@ -13,5 +13,6 @@ public class NumberofDigits {
         NumberofDigits obj = new NumberofDigits();
         int res = obj.Solution(n);
         System.out.println("The number of digits in n are: "+res);
+        sc.close();
     }
 }

@@ -12,7 +12,7 @@ public class SumofElements {
     }
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.println("Enter tje length of array: ");
+        System.out.println("Enter the length of array: ");
         int n = sc.nextInt();
         int[] arr = new int[n];
         System.out.println("Enter the array elements: ");
@@ -21,5 +21,6 @@ public class SumofElements {
         }
         SumofElements obj = new SumofElements();
         System.out.println("The sum of array elements is: "+obj.Sum(n,arr));
+        sc.close();
     }
 }

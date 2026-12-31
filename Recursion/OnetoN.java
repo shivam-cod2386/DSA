@@ -14,5 +14,6 @@ public class OnetoN {
         int n = sc.nextInt();
         OnetoN obj = new OnetoN();
         obj.printOneToN(n);
+        sc.close();
     }
 }

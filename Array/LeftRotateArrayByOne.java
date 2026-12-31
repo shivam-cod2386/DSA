@@ -26,6 +26,7 @@ class LeftRotateArrayByOne{
     }
     LeftRotateArrayByOne obj = new LeftRotateArrayByOne();
     obj.RotateArryByOne(arr, n);
+    sc.close();
     
     
   }
